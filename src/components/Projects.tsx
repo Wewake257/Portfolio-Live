@@ -61,6 +61,19 @@ const categories: Category[] = [
     color: 'primary',
     projects: [
       {
+        title: 'Enterprise GenAI Document & RAG Chatbot',
+        description: 'Citation-backed enterprise policy retrieval engine built with LangChain concepts, sublinear TF-IDF / vector embeddings, automated PII scrubbing, and strict zero-hallucination guardrails deployed via an interactive Streamlit application.',
+        techStack: ['Python', 'Streamlit', 'LangChain', 'Vector Search', 'PII Masking', 'Zero-Hallucination Guardrails'],
+        highlights: [
+          'Header-aware recursive document chunking with 15% sliding window overlap',
+          'Audited cosine similarity rejection floor (0.18) deflecting ungrounded regulatory queries',
+          'Sub-350ms vector similarity lookup with 100% citation auditability (Doc, Section, Chunk ID)',
+          'Automated regex PII scrubbing masking cards, CVVs, phones, and national IDs at runtime'
+        ],
+        githubLink: 'https://github.com/Wewake257/Enterprise-GenAI-RAG-Assistant',
+        icon: Brain,
+      },
+      {
         title: 'Institutional Mutual Fund Analytics & Business Intelligence Platform',
         description: 'Comprehensive investment and business intelligence platform analyzing 40 mutual fund schemes, 46,000 daily NAVs, and 32,778 retail investor transactions. Built an analytical Data Warehouse in SQLite/SQL with Star Schema, calculated rolling CAGR, Sharpe/Sortino ratios, Jensen\'s Alpha, Beta against NIFTY 50, and 99% VaR/CVaR, deployed across a 5-page interactive Power BI executive dashboard.',
         techStack: ['Python', 'SQL (Window Functions)', 'Power BI', 'DAX', 'AMFI API', 'Star Schema Data Warehouse', 'Value at Risk (VaR)'],
