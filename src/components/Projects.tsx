@@ -111,8 +111,60 @@ const categories: Category[] = [
           'Counterfactual explainable AI solvers for debt-service optimization',
           'Interactive Streamlit decision terminal with instant risk sensitivity sliders'
         ],
-        githubLink: 'https://github.com/Wewake257/CreditShield-Pro-App',
+        githubLink: 'https://github.com/Wewake257/CreditShield-Pro',
         icon: DollarSign,
+      },
+      {
+        title: 'ClaimFlow AI — Autonomous Claims Triage & Fast-Track Engine',
+        description: 'End-to-end automated health & general insurance claims processing engine combining document OCR verification, XGBoost fraud detection (0.925 ROC-AUC), and rule-based Straight-Through Processing (STP) across 10,000 claims.',
+        techStack: ['Python', 'FastAPI', 'REST APIs', 'OCR', 'XGBoost', 'STP Automation'],
+        highlights: [
+          'Auto-approves 15.24% low-risk claims in 2.59 minutes (vs 48-hour legacy baseline)',
+          'Cuts overall enterprise claims turnaround time (TAT) by 84.2% to 7.58 hours',
+          'High-precision fraud quarantine isolating 11.10% high-risk SIU claims (0.925 ROC-AUC)',
+          'API-driven adjudication routing with operational telemetry cockpit'
+        ],
+        githubLink: 'https://github.com/Wewake257/InsurTech-Claims-STP-Automation',
+        icon: Briefcase,
+      },
+      {
+        title: 'SpreadsheetSentinel — Self-Healing Data Hygiene & Reconciliation Engine',
+        description: 'Autonomous tabular anomaly repair and multi-table reconciliation terminal profiling 12 spreadsheet error classes, applying deterministic repairs with cell-level audit changelogs, and executing two-stage RapidFuzz matching in Streamlit.',
+        techStack: ['Python', 'Streamlit', 'RapidFuzz', 'OpenPyXL', 'Data Quality', 'Audit Trails'],
+        highlights: [
+          'Repairs 12 common spreadsheet corruption classes including scientific IDs & date drift',
+          'Reconciles multi-system ERP, finance, and operations tables in under 2 seconds',
+          'Maintains immutable cell-by-cell audit logs with confidence scores',
+          'Exports executive multi-tab formatted Excel reconciliation workbooks'
+        ],
+        githubLink: 'https://github.com/Wewake257/Self-Healing-Spreadsheet-Automation-Engine',
+        icon: FileSpreadsheet,
+      },
+      {
+        title: 'TalentScout AI — Automated Resume Screening & Hiring Workflow',
+        description: 'Automated candidate screening and recruitment orchestration pipeline built with n8n, LangChain, and Python scoring JD fit (0–100%) in under 4 seconds per profile and drafting tailored evaluation questions.',
+        techStack: ['n8n', 'LangChain', 'Python', 'Webhooks', 'GenAI', 'Workflow Automation'],
+        highlights: [
+          'Webhook-triggered candidate intake parsing structured JD and skill requirements',
+          'Cuts manual resume screening effort by 88% with instant 0–100% fit scoring',
+          'Generates role-specific interview evaluation questions targeting candidate skill gaps',
+          'Automated candidate routing across shortlisted, review, and declined buckets'
+        ],
+        githubLink: 'https://github.com/Wewake257/n8n-HR-AI-Recruitment-Automation',
+        icon: Users,
+      },
+      {
+        title: 'TalentPulse AI — Autonomous HR Workforce Intelligence & Succession Swarm',
+        description: 'Multi-agent workforce intelligence swarm orchestrating flight-risk scoring, 9-box performance-potential mapping, and vector cosine succession ranking with ROI retention modeling across 1,000+ personnel rosters.',
+        techStack: ['Python', 'n8n', 'Scikit-Learn', 'Plotly', 'Vector Search', 'Multi-Agent Swarm'],
+        highlights: [
+          '5-agent analytical pipeline flagging burnout and attrition vulnerability early',
+          'Dynamic 9-box grid and vector similarity matching for top-3 internal successors',
+          'Auto-generated 90-day capability readiness roadmaps',
+          'Quantified retention intervention ROI modeling for HR leadership'
+        ],
+        githubLink: 'https://github.com/Wewake257/n8n-Advanced-HR-Talent-Intelligence-Swarm',
+        icon: Sparkles,
       },
       {
         title: 'Enterprise Customer Churn Intelligence & Financial Retention Platform',

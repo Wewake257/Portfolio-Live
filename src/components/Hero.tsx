@@ -33,12 +33,12 @@ const Hero = () => {
               Vivek<br />Kumar
             </h1>
             <p className="mt-6 max-w-md mx-auto lg:mx-0 text-sm text-muted-foreground leading-relaxed">
-              Turning business and people data into clear insights, dashboards, and decisions.
+              Turning complex business and operational data into actionable insights, AI solutions, and executive decisions.
             </p>
             <h2 className="mt-8 text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[0.95]">
-              <span className="lux-text-brand">Data Analyst</span>
+              <span className="lux-text-brand">Analytics Consultant</span>
               <br />
-              <span className="text-foreground">&amp; HR Analytics</span>
+              <span className="text-foreground">&amp; AI Solutions</span>
             </h2>
             <div className="mt-6 flex justify-center lg:justify-start gap-3">
               <a href="#projects" className="lux-btn lux-btn-primary !py-2 !px-4 text-xs">

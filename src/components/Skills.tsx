@@ -57,7 +57,8 @@ const mlAndQuantitative = [
   { name: 'Weight of Evidence (WOE) & IV', icon: Gauge },
   { name: 'Supervised Classification', icon: Binary },
   { name: 'LightGBM & XGBoost', icon: Zap },
-  { name: 'Time-Series Forecasting', icon: TrendingUp },
+  { name: 'GenAI, RAG & LLMs', icon: Brain },
+  { name: 'Prompt Engineering', icon: Sparkles },
   { name: 'Markowitz MPT & Monte Carlo', icon: Target },
   { name: 'Value at Risk (VaR / CVaR)', icon: ShieldCheck },
   { name: 'Multi-Touch Attribution', icon: Layers },
@@ -84,6 +85,8 @@ const dataEngineering = [
   { name: 'Fact-Dimension Modeling', icon: Boxes },
   { name: 'Git & GitHub Version Control', icon: GitBranch },
   { name: 'Streamlit Applications', icon: Code2 },
+  { name: 'n8n & Power Platform', icon: Workflow },
+  { name: 'RapidFuzz & Data Hygiene', icon: Sparkles },
   { name: 'AWS EC2 Foundations', icon: Database },
 ];
 

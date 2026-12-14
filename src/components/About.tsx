@@ -7,8 +7,8 @@ const education = [
     degree: 'M.Sc. in Analytics',
     institution: 'Tata Institute of Social Sciences (TISS), Mumbai',
     year: '2025 – 2027',
-    score: 'Score: 78%',
-    focus: 'Predictive Analytics, Financial & Risk Modeling, Econometrics, ML, Big Data Infrastructure',
+    score: '8.0 CGPA',
+    focus: 'Predictive Analytics, Statistical Inference, Financial & Risk Modeling, SQL Warehousing, Machine Learning, GenAI',
   },
   {
     degree: 'B.Sc. in Management (Hospitality & Hotel Admin)',
@@ -54,6 +54,12 @@ const certifications = [
   },
   {
     year: '2024',
+    title: 'Complete Guide to Power BI for Data Analysts',
+    issuer: 'Microsoft Press – Chris Sorensen',
+    detail: 'Star-schema modeling, DAX measures, Power Query transformations, and executive BI dashboards',
+  },
+  {
+    year: '2024',
     title: 'Commercial Banking & Financial Analytics Virtual Experience',
     issuer: 'JPMorgan Chase & Co. / Forage',
     detail: 'Credit risk assessment, financial statement ratio analysis, cash-flow forecasting, and executive deck creation',
@@ -67,10 +73,10 @@ const certifications = [
 ];
 
 const verifiedMetrics = [
-  { label: 'Verified Experience', value: '2Y 5M', sub: 'Across 4 industry roles' },
-  { label: 'ETL Overhead Saved', value: '60%', sub: 'Automated data pipelines' },
-  { label: 'Throughput Reliability', value: '+18%', sub: 'Predictive modeling at Jio' },
-  { label: 'Productivity Lift', value: '+25%', sub: 'Operations & L&D diagnostics' },
+  { label: 'Verified Experience', value: '2+ Yrs', sub: 'Full-Time + 6M Internships' },
+  { label: 'Data Prep Saved', value: '35%', sub: '10,000+ records automated' },
+  { label: 'Model Reliability', value: '+18%', sub: 'Sentiment-validated ML at Jio' },
+  { label: 'Platform Reach', value: '5,000+', sub: 'Multi-unit ops & LMS rollouts' },
 ];
 
 const About = () => {
@@ -112,7 +118,7 @@ const About = () => {
               I am an <span className="lux-text-brand font-semibold">M.Sc. Analytics candidate at TISS Mumbai</span> with <span className="font-semibold text-foreground">2 years and 5 months</span> of industry experience translating complex business and operational workflows into measurable, data-driven outcomes.
             </p>
             <p className="mt-5 text-muted-foreground leading-relaxed">
-              My hands-on experience bridges predictive machine learning with executive reporting: architecting end-to-end classification engines at <span className="text-foreground font-medium">Jio Platforms Limited</span> (boosting throughput reliability by ~18%), building automated data ingestion pipelines at <span className="text-foreground font-medium">OrgaKnow</span> (reducing manual ETL overhead by 60%), and steering operations analytics at <span className="text-foreground font-medium">Barbeque Nation Hospitality</span> and <span className="text-foreground font-medium">BJT Global</span> (driving a 25% productivity gain and 20% turnover reduction).
+              My hands-on experience bridges predictive machine learning with executive consulting: architecting predictive pipelines across ~920 personnel at <span className="text-foreground font-medium">Jio Platforms Limited</span> (lifting reliability ~18%), engineering automated intake and PoC Streamlit dashboards across 10,000+ records at <span className="text-foreground font-medium">OrgaKnow</span> (cutting manual prep by 35%), and standardising SOPs and multi-unit analytics at <span className="text-foreground font-medium">BJT Global</span> and <span className="text-foreground font-medium">Barbeque Nation Hospitality</span> (cutting wait time by 12% across 5,000+ personnel).
             </p>
             <p className="mt-5 text-muted-foreground leading-relaxed">
               Proficient in Python (Pandas, Scikit-Learn, LightGBM, XGBoost), SQL (CTEs, Window Functions, PostgreSQL, MySQL), Power BI (DAX, Star-Schema), Advanced Excel (Power Query, Power Pivot), and Lean Six Sigma (DMAIC, VSM), I build production analytics platforms that replace guesswork with mathematical certainty.
@@ -139,7 +145,7 @@ const About = () => {
               </div>
               <div>
                 <div className="mono text-[10px] uppercase tracking-widest text-muted-foreground">Education</div>
-                <div className="mt-1 flex items-center gap-2"><GraduationCap className="w-4 h-4 text-accent" /> TISS Mumbai (78%)</div>
+                <div className="mt-1 flex items-center gap-2"><GraduationCap className="w-4 h-4 text-accent" /> TISS Mumbai (8.0 CGPA)</div>
               </div>
             </div>
           </div>
